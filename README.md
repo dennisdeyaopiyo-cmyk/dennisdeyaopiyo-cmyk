@@ -62,15 +62,48 @@ A sensor-data and farmer-advisory platform connecting ESP32 telemetry to a Djang
 
 ## Technology toolkit
 
-Skill levels below follow the proficiency tiers on my portfolio; depth varies by tool and project.
+My stack branches across software, cloud, DevOps, data, and connected devices. Expand a leaf to explore the tools and proficiency tiers.
 
-**Expert** · Python · TypeScript / JavaScript · Docker · Git & GitHub<br />
-**Advanced** · Go · SQL / PostgreSQL · Google Cloud (GCP) · AWS · CI/CD · Linux<br />
-**Proficient** · Java · Redis<br />
-**Intermediate** · C / C++ · Kubernetes · Terraform<br />
-**Currently learning** · Rust
+<div align="center">
+  <a href="https://dennis-opiyo-portfolio.vercel.app/">
+    <img src="./skill-tree.svg" alt="A branching technology tree with leaves for programming languages, cloud, DevOps, data, and IoT" width="100%" />
+  </a>
+  <p><a href="https://dennis-opiyo-portfolio.vercel.app/">Explore the live, interactive skill tree ↗</a></p>
+</div>
 
-**Also used in projects** · React · Node.js · Express · Django REST Framework · ESP32 · Tailwind CSS · Firebase · MQTT
+<details>
+  <summary>🍃 Programming languages</summary>
+  <p><strong>Expert:</strong> Python · TypeScript / JavaScript<br />
+  <strong>Advanced:</strong> Go<br />
+  <strong>Proficient:</strong> Java<br />
+  <strong>Intermediate:</strong> C / C++<br />
+  <strong>Currently learning:</strong> Rust</p>
+  <p>Also used: React · Node.js · Express · Django REST Framework</p>
+</details>
+
+<details>
+  <summary>🍃 Cloud platforms</summary>
+  <p><strong>Advanced:</strong> Google Cloud Platform (Cloud Run, Cloud Storage, Compute Engine, IAM) · AWS (EC2, S3, Lambda, Route 53)</p>
+</details>
+
+<details>
+  <summary>🍃 DevOps &amp; containers</summary>
+  <p><strong>Expert:</strong> Docker · Git &amp; GitHub<br />
+  <strong>Advanced:</strong> CI/CD · GitHub Actions · Linux<br />
+  <strong>Intermediate:</strong> Kubernetes · Terraform</p>
+</details>
+
+<details>
+  <summary>🍃 Data &amp; backend tools</summary>
+  <p><strong>Advanced:</strong> SQL · PostgreSQL<br />
+  <strong>Proficient:</strong> Redis<br />
+  Also used: Firebase · Tailwind CSS</p>
+</details>
+
+<details>
+  <summary>🍃 IoT &amp; connected devices</summary>
+  <p>ESP32 · MQTT · sensor telemetry · connected-device dashboards</p>
+</details>
 
 ## Education & community
 

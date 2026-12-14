@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title description">
+  <title id="title">Dennis Opiyo's technology tree</title>
+  <desc id="description">A glowing cyan and blue tree with five leaves for programming languages, cloud platforms, DevOps, data and APIs, and IoT.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05091A"/>
+      <stop offset="1" stop-color="#0A1D38"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0ED4E8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#557BFF" stop-opacity=".24"/>
+    </linearGradient>
+    <linearGradient id="branch" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#16D9ED"/>
+      <stop offset="1" stop-color="#6689FF"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#8CB7FF" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="520" rx="26" fill="url(#background)"/>
+  <rect width="1200" height="520" rx="26" fill="url(#grid)"/>
+  <text x="600" y="46" fill="#A8B9D2" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">THE TECHNOLOGY CANOPY</text>
+  <path d="M600 474L600 184" fill="none" stroke="#16D9ED" stroke-width="8" stroke-linecap="round"/>
+  <path d="M600 277C575 265 551 251 530 244M600 277C625 265 649 251 670 244M600 351C580 351 563 355 544 364M600 351C620 351 637 355 656 364" fill="none" stroke="url(#branch)" stroke-width="5" stroke-linecap="round"/>
+  <g fill="url(#leaf)" stroke="url(#branch)" stroke-width="2.5">
+    <path d="M600 184C551 151 558 92 600 60C642 92 649 151 600 184Z"/>
+    <path d="M530 249C461 241 397 183 393 130C466 131 519 181 530 249Z"/>
+    <path d="M670 249C739 241 803 183 807 130C734 131 681 181 670 249Z"/>
+    <path d="M544 364C476 332 397 344 352 402C414 437 501 416 544 364Z"/>
+    <path d="M656 364C724 332 803 344 848 402C786 437 699 416 656 364Z"/>
+  </g>
+  <g fill="none" stroke="#66E8F4" stroke-opacity=".52" stroke-width="1.5" stroke-linecap="round">
+    <path d="M600 178V72M600 181C555 160 516 145 405 132M600 181C645 160 684 145 795 132M600 277C568 253 515 218 376 398M600 277C632 253 685 218 824 398"/>
+  </g>
+  <g fill="#E9F7FF" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.2" text-anchor="middle">
+    <text x="600" y="128">LANGUAGES</text>
+    <text x="465" y="196">CLOUD</text>
+    <text x="735" y="196">DEVOPS</text>
+    <text x="445" y="390">DATA &amp; APIs</text>
+    <text x="755" y="390">IoT</text>
+  </g>
+  <g fill="#3DE2E9">
+    <circle cx="600" cy="474" r="5"/>
+    <circle cx="600" cy="279" r="5"/>
+    <circle cx="530" cy="249" r="4"/>
+    <circle cx="670" cy="249" r="4"/>
+    <circle cx="544" cy="364" r="4"/>
+    <circle cx="656" cy="364" r="4"/>
+  </g>
+</svg>
