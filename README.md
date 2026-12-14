@@ -1,72 +1,78 @@
 <div align="center">
-  <img src="https://dennis-opiyo-portfolio.vercel.app/dennis_photo.png" alt="Dennis Deya" width="132" />
+  <img src="./profile-banner.svg" alt="Building thoughtful software across full-stack, cloud, and IoT" width="100%" />
+  <br /><br />
+  <img src="./20260908_132034.jpg" alt="Dennis Deya" width="132" />
   <h1>Dennis Deya</h1>
-  <p><strong>Full-Stack Developer · Cloud Engineer · IoT Builder</strong></p>
-  <p>Building practical software, connected systems, and cloud-ready applications.</p>
+  <p><strong>Full-Stack Developer&nbsp; · &nbsp;Cloud Engineer&nbsp; · &nbsp;IoT Builder</strong></p>
+  <p>Turning useful ideas into connected, dependable digital products.</p>
   <p>
-    <a href="https://dennis-opiyo-portfolio.vercel.app/">Portfolio</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:dennisdeyaopiyo@gmail.com">Email</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/dennisdeyaopiyo-cmyk">GitHub</a>
+    <a href="https://dennis-opiyo-portfolio.vercel.app/">↗ Portfolio</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="mailto:dennisdeyaopiyo@gmail.com">✉ Email</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/dennisdeyaopiyo-cmyk">⌘ GitHub</a>
   </p>
 </div>
 
 ---
 
-## About
+### A little about me
 
-I work across full-stack development, cloud engineering, and the Internet of Things. I enjoy taking an idea from interface and API design through deployment, then connecting software to the physical world with sensors and automation.
+I build across the stack: from interfaces and backend services to cloud infrastructure and connected devices. I’m especially interested in technology that solves practical problems and works reliably beyond the demo.
 
-My current focus is **food safety**: developing an IoT system that can monitor storage conditions and grow into a broader facility-protection solution, including pest deterrence and access monitoring.
+> **Current build · Food safety IoT**<br />
+> Developing a smarter food-safety system that goes beyond environmental monitoring, with plans for pest deterrence and alerts to help protect facilities from unauthorized access.
 
 ## Selected work
 
-| Project | What it is |
-| --- | --- |
-| **Food Safety & Facility Guardian** · *In progress* | An IoT project focused on food safety. The goal is to monitor storage conditions and extend the system with humane pest deterrence and alerts for unauthorized access. |
-| **Smart Door Visitor Monitor** | A connected door concept that distinguishes known from unknown visitors and notifies the owner so they can review activity. |
-| **Payment Integration Demo** | A payment-checkout demo exploring a payment-provider integration. Payment credentials should only be entered through the provider's approved authorization flow. |
-| **Threadline Clothing Store** | A shopping platform focused on clothing and the online retail experience. |
+### 🌡️ Food Safety & Facility Guardian <sup>IN PROGRESS</sup>
+An IoT concept for safer food storage: monitor conditions, detect problems early, and explore responsible pest deterrence and facility access alerts.
 
-### Project links
+### 🚪 Smart Door Visitor Monitor
+A connected entry system concept that recognizes familiar visitors, flags unknown activity, and notifies the owner.
 
-- [Payment Integration Demo](https://paystack-intergrations.vercel.app/)
-- [Threadline Clothing Store](https://threadline-orcin-phi.vercel.app/)
-- [Portfolio](https://dennis-opiyo-portfolio.vercel.app/)
+### 🧵 Threadline — Clothing Store
+A shopping experience built around browsing and buying clothing online.
+
+[Open the live project ↗](https://threadline-orcin-phi.vercel.app/)
+
+### 💳 Payment Integration Demo
+A checkout integration experiment connecting a customer-facing payment flow with Paystack. Payment authorization should happen through approved provider interfaces—not by collecting a customer's M-Pesa PIN.
+
+[Open the live project ↗](https://paystack-intergrations.vercel.app/)
 
 ## Technology toolkit
 
-These are areas and tools I work with across projects; my depth varies by technology.
+I work across these areas, with experience that varies by tool and project.
 
 **Languages**<br />
-![JavaScript](https://img.shields.io/badge/JavaScript-555?style=flat-square&logo=javascript) ![TypeScript](https://img.shields.io/badge/TypeScript-555?style=flat-square&logo=typescript) ![Python](https://img.shields.io/badge/Python-555?style=flat-square&logo=python)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=3178C6) ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=3776AB)
 
 **Frontend**<br />
-![React](https://img.shields.io/badge/React-555?style=flat-square&logo=react) ![HTML5](https://img.shields.io/badge/HTML5-555?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-555?style=flat-square&logo=css3)
+![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-1F2937?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1F2937?style=flat-square&logo=css3&logoColor=1572B6)
 
-**Backend and data**<br />
-![Node.js](https://img.shields.io/badge/Node.js-555?style=flat-square&logo=nodedotjs) ![Express](https://img.shields.io/badge/Express-555?style=flat-square&logo=express) ![REST APIs](https://img.shields.io/badge/REST_APIs-555?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-555?style=flat-square&logo=postgresql) ![MongoDB](https://img.shields.io/badge/MongoDB-555?style=flat-square&logo=mongodb)
+**Backend & data**<br />
+![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=FFFFFF) ![REST APIs](https://img.shields.io/badge/REST_APIs-1F2937?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=flat-square&logo=mongodb&logoColor=47A248)
 
-**Cloud and delivery**<br />
-![AWS](https://img.shields.io/badge/AWS-555?style=flat-square&logo=amazonaws) ![Docker](https://img.shields.io/badge/Docker-555?style=flat-square&logo=docker) ![Kubernetes](https://img.shields.io/badge/Kubernetes-555?style=flat-square&logo=kubernetes) ![Terraform](https://img.shields.io/badge/Terraform-555?style=flat-square&logo=terraform) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-555?style=flat-square&logo=githubactions) ![Linux](https://img.shields.io/badge/Linux-555?style=flat-square&logo=linux) ![Git](https://img.shields.io/badge/Git-555?style=flat-square&logo=git)
+**Cloud & delivery**<br />
+![AWS](https://img.shields.io/badge/AWS-1F2937?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2937?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Terraform](https://img.shields.io/badge/Terraform-1F2937?style=flat-square&logo=terraform&logoColor=844FBA) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1F2937?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032)
 
-**IoT and connected devices**<br />
-![ESP32 and Arduino](https://img.shields.io/badge/ESP32%20%2F%20Arduino-555?style=flat-square) ![MQTT](https://img.shields.io/badge/MQTT-555?style=flat-square&logo=eclipse-mosquitto)
+**IoT & connected devices**<br />
+![ESP32 and Arduino](https://img.shields.io/badge/ESP32%20%2F%20Arduino-1F2937?style=flat-square) ![MQTT](https://img.shields.io/badge/MQTT-1F2937?style=flat-square&logo=eclipsemosquitto&logoColor=FFFFFF)
 
-## Ideas on my roadmap
+## Ideas I’d love to explore
 
-Five concepts I would like to explore in other areas of technology:
-
-1. **AI & knowledge tools** — A private, source-linked assistant for searching personal or team documents.
-2. **Data engineering** — An open-data pipeline with validation, transformation, and an interactive insights dashboard.
-3. **Mobile development** — An offline-first field inspection app that syncs safely when a connection returns.
-4. **Cloud & DevOps** — A reusable deployment starter with infrastructure as code, monitoring, and cost visibility.
-5. **Accessibility** — A browser-based helper that checks common accessibility issues and explains practical fixes.
+- **AI:** A private, source-linked assistant for searching team or personal documents.
+- **Data:** An open-data pipeline with validation and an interactive insights dashboard.
+- **Mobile:** An offline-first field inspection app with reliable background sync.
+- **Cloud:** A reusable deployment starter with infrastructure as code, monitoring, and cost visibility.
+- **Accessibility:** A browser helper that explains practical fixes for common accessibility issues.
 
 ---
 
 <div align="center">
-  <strong>Have a project in mind?</strong><br />
-  <a href="mailto:dennisdeyaopiyo@gmail.com">Get in touch</a>
+  <p><strong>Have a useful problem to solve?</strong></p>
+  <a href="mailto:dennisdeyaopiyo@gmail.com">Let’s build something thoughtful ↗</a>
+  <br /><br />
+  <sub>Portfolio · <a href="https://dennis-opiyo-portfolio.vercel.app/">dennis-opiyo-portfolio.vercel.app</a></sub>
 </div>
