@@ -1,38 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
-  <title id="title">Building thoughtful software</title>
-  <desc id="description">A dark navy banner with bright teal, blue, and coral accents and an abstract network motif, representing full-stack, cloud, and IoT engineering.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title description">
+  <title id="title">Building reliable digital systems</title>
+  <desc id="description">A dark navy banner with cyan and electric blue gradients, a subtle grid, and a connected technology motif.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101827"/>
-      <stop offset="1" stop-color="#172C3C"/>
+      <stop offset="0" stop-color="#05091A"/>
+      <stop offset="1" stop-color="#091A35"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#69F0D1"/>
-      <stop offset="1" stop-color="#57B8FF"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#13D8EC"/>
+      <stop offset="1" stop-color="#6387FF"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#B8D7E8" stroke-opacity=".055"/>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#8CB7FF" stroke-opacity=".08"/>
     </pattern>
   </defs>
-  <rect width="1200" height="340" rx="26" fill="url(#background)"/>
-  <rect width="1200" height="340" rx="26" fill="url(#grid)"/>
-  <circle cx="1050" cy="5" r="205" fill="#57B8FF" opacity=".07"/>
-  <circle cx="1110" cy="20" r="125" fill="#69F0D1" opacity=".06"/>
-  <path d="M770 276 900 194l110 38 116-114" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".7"/>
-  <path d="m850 82 92 64 92-54 88 26" fill="none" stroke="#69F0D1" stroke-width="1.5" stroke-opacity=".45"/>
-  <g fill="#101827" stroke="#69F0D1" stroke-width="2">
-    <circle cx="770" cy="276" r="7"/>
-    <circle cx="900" cy="194" r="7"/>
-    <circle cx="1010" cy="232" r="7"/>
-    <circle cx="1126" cy="118" r="7" stroke="#FF8A76"/>
-    <circle cx="850" cy="82" r="6"/>
-    <circle cx="942" cy="146" r="6"/>
-    <circle cx="1034" cy="92" r="6"/>
-    <circle cx="1122" cy="118" r="6"/>
+  <rect width="1200" height="370" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="370" rx="28" fill="url(#grid)"/>
+  <circle cx="1055" cy="170" r="205" fill="#087FFF" opacity=".06"/>
+  <circle cx="1055" cy="170" r="160" fill="none" stroke="#16D9F0" stroke-opacity=".11"/>
+  <circle cx="1055" cy="170" r="116" fill="none" stroke="#5487FF" stroke-opacity=".18"/>
+  <path d="M785 268 898 210l104 28 103-109M850 112l96 58 110-66 78 22" fill="none" stroke="url(#accent)" stroke-opacity=".7" stroke-width="2"/>
+  <g fill="#07142B" stroke="#16D9F0" stroke-width="2">
+    <circle cx="785" cy="268" r="7"/>
+    <circle cx="898" cy="210" r="7"/>
+    <circle cx="1002" cy="238" r="7"/>
+    <circle cx="1105" cy="129" r="7"/>
+    <circle cx="850" cy="112" r="6"/>
+    <circle cx="946" cy="170" r="6"/>
+    <circle cx="1056" cy="104" r="6"/>
+    <circle cx="1134" cy="126" r="6" stroke="#6387FF"/>
   </g>
-  <path d="M80 79h42" stroke="#69F0D1" stroke-width="4" stroke-linecap="round"/>
-  <text x="80" y="126" fill="#A9BED0" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">FULL-STACK  /  CLOUD  /  IoT</text>
-  <text x="76" y="197" fill="#F4F8FC" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">Building thoughtful</text>
-  <text x="76" y="254" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">digital systems.</text>
-  <text x="80" y="296" fill="#A9BED0" font-family="Arial, Helvetica, sans-serif" font-size="17">From the first interface to the cloud—and out into the real world.</text>
+  <rect x="74" y="58" width="282" height="35" rx="17.5" fill="#062B36" stroke="#13D8EC" stroke-opacity=".45"/>
+  <circle cx="94" cy="75.5" r="5" fill="#38E7B5"/>
+  <text x="109" y="81" fill="#8BF3DC" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">SOFTWARE  ·  CLOUD  ·  IoT</text>
+  <text x="72" y="166" fill="#F4F8FF" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.3">Building reliable</text>
+  <text x="72" y="222" fill="url(#accent)" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.3">digital systems.</text>
+  <text x="76" y="275" fill="#A8B9D2" font-family="Arial, Helvetica, sans-serif" font-size="17">Full-stack products · Cloud infrastructure · Connected devices</text>
+  <path d="M76 316h72" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
 </svg>

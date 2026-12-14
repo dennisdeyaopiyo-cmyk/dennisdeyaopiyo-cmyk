@@ -1,10 +1,13 @@
 <div align="center">
-  <img src="./profile-banner.svg" alt="Building thoughtful software across full-stack, cloud, and IoT" width="100%" />
+  <img src="./profile-banner.svg" alt="Building reliable software across full-stack, cloud, and IoT" width="100%" />
   <br /><br />
-  <img src="./20260908_132034.jpg" alt="Dennis Deya" width="132" />
-  <h1>Dennis Deya</h1>
-  <p><strong>Full-Stack Developer&nbsp; · &nbsp;Cloud Engineer&nbsp; · &nbsp;IoT Builder</strong></p>
-  <p>Turning useful ideas into connected, dependable digital products.</p>
+  <img src="./profile-photo.png" alt="Portrait of Dennis Opiyo in a cyan and blue circular frame" width="156" />
+  <h1>Dennis Opiyo</h1>
+  <p><strong>Software &amp; Cloud Engineer</strong><br />Full-Stack Development · Cloud Infrastructure · IoT</p>
+  <p>
+    <img src="https://img.shields.io/badge/Available_for_software_%26_cloud_roles-063B43?style=for-the-badge&logo=githubsponsors&logoColor=57F2CE" alt="Available for software and cloud engineering roles" />
+    <img src="https://img.shields.io/badge/MMUST-102B54?style=for-the-badge&logo=academia&logoColor=8ACBFF" alt="Computer Science at MMUST" />
+  </p>
   <p>
     <a href="https://dennis-opiyo-portfolio.vercel.app/">↗ Portfolio</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -16,51 +19,67 @@
 
 ---
 
-### A little about me
+## Building resilient systems
 
-I build across the stack: from interfaces and backend services to cloud infrastructure and connected devices. I’m especially interested in technology that solves practical problems and works reliably beyond the demo.
+I’m a software and cloud engineer studying Computer Science at **Masinde Muliro University of Science and Technology (MMUST)**. I build across cloud infrastructure, containers, microservices, and full-stack applications, with a focus on practical systems that work reliably beyond the demo.
 
-> **Current build · Food safety IoT**<br />
-> Developing a smarter food-safety system that goes beyond environmental monitoring, with plans for pest deterrence and alerts to help protect facilities from unauthorized access.
+### Current focus · Food safety IoT
 
-## Selected work
+I’m developing an IoT system for safer food storage: monitoring environmental conditions and exploring responsible pest deterrence and access alerts to help protect facilities.
 
-### 🌡️ Food Safety & Facility Guardian <sup>IN PROGRESS</sup>
-An IoT concept for safer food storage: monitor conditions, detect problems early, and explore responsible pest deterrence and facility access alerts.
+## Selected projects
 
-### 🚪 Smart Door Visitor Monitor
-A connected entry system concept that recognizes familiar visitors, flags unknown activity, and notifies the owner.
+### MMUST Campus Cloud Sync & Document Portal
+A cloud-native learning resource hub with a Go API on Google Cloud Run, signed Cloud Storage downloads, PostgreSQL, and a React frontend.
 
-### 🧵 Threadline — Clothing Store
-A shopping experience built around browsing and buying clothing online.
+**Go · GCP Cloud Run · Cloud Storage · PostgreSQL · React · Docker**<br />
+[Repository](https://github.com/dennisopiyo/mmust-campus-cloud-sync) · [Live demo](https://mmust-cloud-sync.demo.app)
 
-[Open the live project ↗](https://threadline-orcin-phi.vercel.app/)
+### Multi-Cloud Infrastructure Provisioner
+A Python and Terraform CLI for provisioning infrastructure across AWS and Google Cloud.
 
-### 💳 Payment Integration Demo
-A checkout integration experiment connecting a customer-facing payment flow with Paystack. Payment authorization should happen through approved provider interfaces—not by collecting a customer's M-Pesa PIN.
+**Python · Terraform · AWS · GCP · Docker**<br />
+[Repository](https://github.com/dennisopiyo/multicloud-terraform-cli)
 
-[Open the live project ↗](https://paystack-intergrations.vercel.app/)
+### Distributed Task Queue & Real-Time Monitor
+A background-job system using Redis and Node.js worker pools, with a live dashboard for queue activity.
+
+**TypeScript · Node.js · Redis · Docker · React**<br />
+[Repository](https://github.com/dennisopiyo/distributed-task-queue) · [Live demo](https://distributed-queue-dashboard.demo.app)
+
+### Agribusiness IoT & Yield Forecasting
+A sensor-data and farmer-advisory platform connecting ESP32 telemetry to a Django REST API and dashboard.
+
+**Python · Django REST Framework · PostgreSQL · ESP32 · React**<br />
+[Repository](https://github.com/dennisopiyo/agri-iot-smart-yield) · [Live demo](https://agri-iot-kenya.demo.app)
+
+### More builds
+
+- **Food Safety & Facility Guardian** — Current IoT project to monitor storage conditions and explore pest deterrence and access alerts.
+- **Smart Door Visitor Monitor** — Connected-door concept for notifying owners about recognized and unknown visitors.
+- **Threadline Clothing Store** — [Live clothing-shopping experience](https://threadline-orcin-phi.vercel.app/).
+- **Payment Integration Demo** — [Paystack checkout experiment](https://paystack-intergrations.vercel.app/). Payment authorization belongs in the provider’s approved flow; never collect a customer’s M-Pesa PIN.
 
 ## Technology toolkit
 
-I work across these areas, with experience that varies by tool and project.
+Skill levels below follow the proficiency tiers on my portfolio; depth varies by tool and project.
 
-**Languages**<br />
-![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=3178C6) ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=3776AB)
+**Expert** · Python · TypeScript / JavaScript · Docker · Git & GitHub<br />
+**Advanced** · Go · SQL / PostgreSQL · Google Cloud (GCP) · AWS · CI/CD · Linux<br />
+**Proficient** · Java · Redis<br />
+**Intermediate** · C / C++ · Kubernetes · Terraform<br />
+**Currently learning** · Rust
 
-**Frontend**<br />
-![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-1F2937?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1F2937?style=flat-square&logo=css3&logoColor=1572B6)
+**Also used in projects** · React · Node.js · Express · Django REST Framework · ESP32 · Tailwind CSS · Firebase · MQTT
 
-**Backend & data**<br />
-![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=FFFFFF) ![REST APIs](https://img.shields.io/badge/REST_APIs-1F2937?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=flat-square&logo=mongodb&logoColor=47A248)
+## Education & community
 
-**Cloud & delivery**<br />
-![AWS](https://img.shields.io/badge/AWS-1F2937?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F2937?style=flat-square&logo=kubernetes&logoColor=326CE5) ![Terraform](https://img.shields.io/badge/Terraform-1F2937?style=flat-square&logo=terraform&logoColor=844FBA) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1F2937?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=FCC624) ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=F05032)
+- **BSc Computer Science** — MMUST, 2023–2027
+- **Student Tech Lead & Cloud Peer Mentor** — MMUST Developer Student Community
+- **1st place** — MMUST Annual Innovation Hackathon, 2025
+- **14+ projects built** across full-stack, cloud, and IoT work
 
-**IoT & connected devices**<br />
-![ESP32 and Arduino](https://img.shields.io/badge/ESP32%20%2F%20Arduino-1F2937?style=flat-square) ![MQTT](https://img.shields.io/badge/MQTT-1F2937?style=flat-square&logo=eclipsemosquitto&logoColor=FFFFFF)
-
-## Ideas I’d love to explore
+## Ideas for future builds
 
 - **AI:** A private, source-linked assistant for searching team or personal documents.
 - **Data:** An open-data pipeline with validation and an interactive insights dashboard.
@@ -74,5 +93,5 @@ I work across these areas, with experience that varies by tool and project.
   <p><strong>Have a useful problem to solve?</strong></p>
   <a href="mailto:dennisdeyaopiyo@gmail.com">Let’s build something thoughtful ↗</a>
   <br /><br />
-  <sub>Portfolio · <a href="https://dennis-opiyo-portfolio.vercel.app/">dennis-opiyo-portfolio.vercel.app</a></sub>
+  <sub>More about my work: <a href="https://dennis-opiyo-portfolio.vercel.app/">dennis-opiyo-portfolio.vercel.app</a></sub>
 </div>
