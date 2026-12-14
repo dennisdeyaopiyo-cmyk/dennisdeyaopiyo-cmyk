@@ -62,48 +62,154 @@ A sensor-data and farmer-advisory platform connecting ESP32 telemetry to a Djang
 
 ## Technology toolkit
 
-My stack branches across software, cloud, DevOps, data, and connected devices. Expand a leaf to explore the tools and proficiency tiers.
+All skill cards are visible immediately, with proficiency, percentage, a static progress bar, focus areas, and project usage. For the live interactive tree, visit [my portfolio ↗](https://dennis-opiyo-portfolio.vercel.app/).
 
-<div align="center">
-  <a href="https://dennis-opiyo-portfolio.vercel.app/">
-    <img src="./skill-tree.svg" alt="A branching technology tree with leaves for programming languages, cloud, DevOps, data, and IoT" width="100%" />
-  </a>
-  <p><a href="https://dennis-opiyo-portfolio.vercel.app/">Explore the live, interactive skill tree ↗</a></p>
-</div>
-
-<details>
-  <summary>🍃 Programming languages</summary>
-  <p><strong>Expert:</strong> Python · TypeScript / JavaScript<br />
-  <strong>Advanced:</strong> Go<br />
-  <strong>Proficient:</strong> Java<br />
-  <strong>Intermediate:</strong> C / C++<br />
-  <strong>Currently learning:</strong> Rust</p>
-  <p>Also used: React · Node.js · Express · Django REST Framework</p>
-</details>
-
-<details>
-  <summary>🍃 Cloud platforms</summary>
-  <p><strong>Advanced:</strong> Google Cloud Platform (Cloud Run, Cloud Storage, Compute Engine, IAM) · AWS (EC2, S3, Lambda, Route 53)</p>
-</details>
-
-<details>
-  <summary>🍃 DevOps &amp; containers</summary>
-  <p><strong>Expert:</strong> Docker · Git &amp; GitHub<br />
-  <strong>Advanced:</strong> CI/CD · GitHub Actions · Linux<br />
-  <strong>Intermediate:</strong> Kubernetes · Terraform</p>
-</details>
-
-<details>
-  <summary>🍃 Data &amp; backend tools</summary>
-  <p><strong>Advanced:</strong> SQL · PostgreSQL<br />
-  <strong>Proficient:</strong> Redis<br />
-  Also used: Firebase · Tailwind CSS</p>
-</details>
-
-<details>
-  <summary>🍃 IoT &amp; connected devices</summary>
-  <p>ESP32 · MQTT · sensor telemetry · connected-device dashboards</p>
-</details>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Python <code>92%</code></h3>
+      <p><strong>EXPERT</strong></p>
+      <p><code>█████████░</code></p>
+      <p>REST APIs (FastAPI/Django), data processing, automation scripts, and AI/ML SDK integrations.</p>
+      <p><code>#FastAPI</code> <code>#Django</code> <code>#Asyncio</code> <code>#Pandas</code></p>
+      <p>Used in 8 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>TypeScript / JavaScript <code>90%</code></h3>
+      <p><strong>EXPERT</strong></p>
+      <p><code>█████████░</code></p>
+      <p>Full-stack React, Node.js/Express backends, async processing, and type-safe APIs.</p>
+      <p><code>#React19</code> <code>#Node.js</code> <code>#Express</code> <code>#Vite</code></p>
+      <p>Used in 10 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Go (Golang) <code>82%</code></h3>
+      <p><strong>ADVANCED</strong></p>
+      <p><code>████████░░</code></p>
+      <p>High-concurrency microservices, CLI tools, gRPC services, and lightweight containerized apps.</p>
+      <p><code>#Goroutines</code> <code>#Gin</code> <code>#gRPC</code> <code>#Microservices</code></p>
+      <p>Used in 4 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Java <code>80%</code></h3>
+      <p><strong>PROFICIENT</strong></p>
+      <p><code>████████░░</code></p>
+      <p>Object-oriented software architecture, Spring Boot APIs, and enterprise systems coursework.</p>
+      <p><code>#SpringBoot</code> <code>#OOP</code> <code>#Maven</code> <code>#JUnit</code></p>
+      <p>Used in 5 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>C / C++ <code>75%</code></h3>
+      <p><strong>INTERMEDIATE</strong></p>
+      <p><code>████████░░</code></p>
+      <p>Memory management, data structures and algorithms, and operating system concepts.</p>
+      <p><code>#Pointers</code> <code>#Algorithms</code> <code>#Memory</code> <code>#SystemCalls</code></p>
+      <p>Used in 3 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>SQL &amp; PostgreSQL <code>88%</code></h3>
+      <p><strong>ADVANCED</strong></p>
+      <p><code>█████████░</code></p>
+      <p>Query optimization, indexing, relational schema design, transactions, and migrations.</p>
+      <p><code>#PostgreSQL</code> <code>#MySQL</code> <code>#Indexing</code> <code>#ORMs</code></p>
+      <p>Used in 9 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Rust <code>62%</code></h3>
+      <p><strong>LEARNING</strong></p>
+      <p><code>██████░░░░</code></p>
+      <p>Exploring memory safety without garbage collection, WebAssembly, and fast systems tooling.</p>
+      <p><code>#Cargo</code> <code>#Ownership</code> <code>#Wasm</code></p>
+      <p>Used in 2 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Google Cloud Platform <code>88%</code></h3>
+      <p><strong>ADVANCED</strong></p>
+      <p><code>█████████░</code></p>
+      <p>Cloud Run, Cloud Storage, Compute Engine, Artifact Registry, and IAM.</p>
+      <p><code>#CloudRun</code> <code>#GCS</code> <code>#ComputeEngine</code> <code>#IAM</code></p>
+      <p>Used in 6 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Amazon Web Services <code>82%</code></h3>
+      <p><strong>ADVANCED</strong></p>
+      <p><code>████████░░</code></p>
+      <p>EC2, S3, Lambda, CloudWatch, and cloud resource administration.</p>
+      <p><code>#EC2</code> <code>#S3</code> <code>#Lambda</code> <code>#Route53</code></p>
+      <p>Used in 5 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Docker &amp; Containerization <code>90%</code></h3>
+      <p><strong>EXPERT</strong></p>
+      <p><code>█████████░</code></p>
+      <p>Multi-stage Dockerfiles, Compose stacks, image optimization, and security scanning.</p>
+      <p><code>#MultiStage</code> <code>#Compose</code> <code>#Alpine</code> <code>#Security</code></p>
+      <p>Used in 9 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Kubernetes <code>76%</code></h3>
+      <p><strong>INTERMEDIATE</strong></p>
+      <p><code>████████░░</code></p>
+      <p>Deployments, Services, Ingress, ConfigMaps, Secrets, and Minikube.</p>
+      <p><code>#Deployments</code> <code>#Services</code> <code>#Ingress</code> <code>#Minikube</code></p>
+      <p>Used in 3 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Terraform (IaC) <code>78%</code></h3>
+      <p><strong>INTERMEDIATE</strong></p>
+      <p><code>████████░░</code></p>
+      <p>Repeatable infrastructure provisioning across Google Cloud and AWS.</p>
+      <p><code>#HCL</code> <code>#State</code> <code>#AWSProvider</code> <code>#GCPProvider</code></p>
+      <p>Used in 3 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CI/CD &amp; GitHub Actions <code>85%</code></h3>
+      <p><strong>ADVANCED</strong></p>
+      <p><code>█████████░</code></p>
+      <p>Automated tests, linting, container builds, and deployments to Cloud Run and EC2.</p>
+      <p><code>#GitHubActions</code> <code>#Pipelines</code> <code>#Testing</code> <code>#Deploy</code></p>
+      <p>Used in 7 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Git &amp; GitHub <code>95%</code></h3>
+      <p><strong>EXPERT</strong></p>
+      <p><code>██████████</code></p>
+      <p>Branching strategies, interactive rebase, pull requests, code reviews, and releases.</p>
+      <p><code>#GitFlow</code> <code>#Rebase</code> <code>#CodeReview</code> <code>#PRAutomation</code></p>
+      <p>Used in 12 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Redis <code>80%</code></h3>
+      <p><strong>PROFICIENT</strong></p>
+      <p><code>████████░░</code></p>
+      <p>In-memory caching, Pub/Sub, rate limiting, and session caching for backend services.</p>
+      <p><code>#Caching</code> <code>#PubSub</code> <code>#Sessions</code> <code>#KeyValue</code></p>
+      <p>Used in 4 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Linux Administration <code>88%</code></h3>
+      <p><strong>ADVANCED</strong></p>
+      <p><code>█████████░</code></p>
+      <p>Ubuntu/Debian servers, Bash, systemd, SSH, firewall configuration, and cron.</p>
+      <p><code>#Bash</code> <code>#SSH</code> <code>#Systemd</code> <code>#Cron</code></p>
+      <p>Used in 8 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Education & community
 
