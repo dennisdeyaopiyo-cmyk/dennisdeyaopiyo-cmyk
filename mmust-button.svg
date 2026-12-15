@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="48" viewBox="0 0 130 48" role="img" aria-labelledby="title">
+  <title id="title">MMUST</title>
+  <rect width="130" height="48" rx="24" fill="#102b54" stroke="#8acbff" stroke-width="2"/>
+  <path d="M24 18l7 5 7-5v12h-3V23l-4 3-4-3v7h-3z" fill="none" stroke="#8acbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="30" fill="#eef8ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">MMUST</text>
+</svg>

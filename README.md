@@ -5,15 +5,13 @@
   <h1>Dennis Opiyo</h1>
   <p><strong>Software &amp; Cloud Engineer</strong><br />Full-Stack Development · Cloud Infrastructure · IoT</p>
   <p>
-    <img src="https://img.shields.io/badge/Available_for_software_%26_cloud_roles-063B43?style=for-the-badge&logo=githubsponsors&logoColor=57F2CE" alt="Available for software and cloud engineering roles" />
-    <img src="https://img.shields.io/badge/MMUST-102B54?style=for-the-badge&logo=academia&logoColor=8ACBFF" alt="Computer Science at MMUST" />
+    <img src="./availability-button.svg" alt="Available for software and cloud roles" width="410" />
+    <img src="./mmust-button.svg" alt="MMUST" width="130" />
   </p>
   <p>
-    <a href="https://dennis-opiyo-portfolio.vercel.app/">↗ Portfolio</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="mailto:dennisdeyaopiyo@gmail.com">✉ Email</a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/dennisdeyaopiyo-cmyk">⌘ GitHub</a>
+    <a href="https://dennis-opiyo-portfolio.vercel.app/"><img src="./portfolio-button.svg" alt="Portfolio" width="150" /></a>
+    <a href="mailto:dennisdeyaopiyo@gmail.com"><img src="./email-button.svg" alt="Email" width="130" /></a>
+    <a href="https://github.com/dennisdeyaopiyo-cmyk"><img src="./github-button.svg" alt="GitHub" width="140" /></a>
   </p>
 </div>
 
@@ -21,37 +19,35 @@
 
 ## Building resilient systems
 
-I’m a software and cloud engineer studying Computer Science at **Masinde Muliro University of Science and Technology (MMUST)**. I build across cloud infrastructure, containers, microservices, and full-stack applications, with a focus on practical systems that work reliably beyond the demo.
+<p align="center">
+  <img src="./about-card.svg" alt="Software and cloud engineer profile summary" width="100%" />
+</p>
 
-### Current focus · Food safety IoT
-
-I’m developing an IoT system for safer food storage: monitoring environmental conditions and exploring responsible pest deterrence and access alerts to help protect facilities.
+<p align="center">
+  <img src="./focus-card.svg" alt="Current focus: Food safety IoT" width="100%" />
+</p>
 
 ## Selected projects
 
-### MMUST Campus Cloud Sync & Document Portal
-A cloud-native learning resource hub with a Go API on Google Cloud Run, signed Cloud Storage downloads, PostgreSQL, and a React frontend.
+<p align="center">
+  <a href="https://github.com/dennisopiyo/mmust-campus-cloud-sync"><img src="./project-mmust.svg" alt="MMUST Campus Cloud Sync &amp; Document Portal" width="100%" /></a>
+</p>
+<p align="center"><a href="https://github.com/dennisopiyo/mmust-campus-cloud-sync">Repository</a> · <a href="https://mmust-cloud-sync.demo.app">Live demo</a></p>
 
-**Go · GCP Cloud Run · Cloud Storage · PostgreSQL · React · Docker**<br />
-[Repository](https://github.com/dennisopiyo/mmust-campus-cloud-sync) · [Live demo](https://mmust-cloud-sync.demo.app)
+<p align="center">
+  <a href="https://github.com/dennisopiyo/multicloud-terraform-cli"><img src="./project-multicloud.svg" alt="Multi-Cloud Infrastructure Provisioner" width="100%" /></a>
+</p>
+<p align="center"><a href="https://github.com/dennisopiyo/multicloud-terraform-cli">Repository</a></p>
 
-### Multi-Cloud Infrastructure Provisioner
-A Python and Terraform CLI for provisioning infrastructure across AWS and Google Cloud.
+<p align="center">
+  <a href="https://github.com/dennisopiyo/distributed-task-queue"><img src="./project-task-queue.svg" alt="Distributed Task Queue &amp; Real-Time Monitor" width="100%" /></a>
+</p>
+<p align="center"><a href="https://github.com/dennisopiyo/distributed-task-queue">Repository</a> · <a href="https://distributed-queue-dashboard.demo.app">Live demo</a></p>
 
-**Python · Terraform · AWS · GCP · Docker**<br />
-[Repository](https://github.com/dennisopiyo/multicloud-terraform-cli)
-
-### Distributed Task Queue & Real-Time Monitor
-A background-job system using Redis and Node.js worker pools, with a live dashboard for queue activity.
-
-**TypeScript · Node.js · Redis · Docker · React**<br />
-[Repository](https://github.com/dennisopiyo/distributed-task-queue) · [Live demo](https://distributed-queue-dashboard.demo.app)
-
-### Agribusiness IoT & Yield Forecasting
-A sensor-data and farmer-advisory platform connecting ESP32 telemetry to a Django REST API and dashboard.
-
-**Python · Django REST Framework · PostgreSQL · ESP32 · React**<br />
-[Repository](https://github.com/dennisopiyo/agri-iot-smart-yield) · [Live demo](https://agri-iot-kenya.demo.app)
+<p align="center">
+  <a href="https://github.com/dennisopiyo/agri-iot-smart-yield"><img src="./project-agri-iot.svg" alt="Agribusiness IoT &amp; Yield Forecasting" width="100%" /></a>
+</p>
+<p align="center"><a href="https://github.com/dennisopiyo/agri-iot-smart-yield">Repository</a> · <a href="https://agri-iot-kenya.demo.app">Live demo</a></p>
 
 ### More builds
 
@@ -62,154 +58,9 @@ A sensor-data and farmer-advisory platform connecting ESP32 telemetry to a Djang
 
 ## Technology toolkit
 
-All skill cards are visible immediately, with proficiency, percentage, a static progress bar, focus areas, and project usage. For the live interactive tree, visit [my portfolio ↗](https://dennis-opiyo-portfolio.vercel.app/).
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Python <code>92%</code></h3>
-      <p><strong>EXPERT</strong></p>
-      <p><code>█████████░</code></p>
-      <p>REST APIs (FastAPI/Django), data processing, automation scripts, and AI/ML SDK integrations.</p>
-      <p><code>#FastAPI</code> <code>#Django</code> <code>#Asyncio</code> <code>#Pandas</code></p>
-      <p>Used in 8 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>TypeScript / JavaScript <code>90%</code></h3>
-      <p><strong>EXPERT</strong></p>
-      <p><code>█████████░</code></p>
-      <p>Full-stack React, Node.js/Express backends, async processing, and type-safe APIs.</p>
-      <p><code>#React19</code> <code>#Node.js</code> <code>#Express</code> <code>#Vite</code></p>
-      <p>Used in 10 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Go (Golang) <code>82%</code></h3>
-      <p><strong>ADVANCED</strong></p>
-      <p><code>████████░░</code></p>
-      <p>High-concurrency microservices, CLI tools, gRPC services, and lightweight containerized apps.</p>
-      <p><code>#Goroutines</code> <code>#Gin</code> <code>#gRPC</code> <code>#Microservices</code></p>
-      <p>Used in 4 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Java <code>80%</code></h3>
-      <p><strong>PROFICIENT</strong></p>
-      <p><code>████████░░</code></p>
-      <p>Object-oriented software architecture, Spring Boot APIs, and enterprise systems coursework.</p>
-      <p><code>#SpringBoot</code> <code>#OOP</code> <code>#Maven</code> <code>#JUnit</code></p>
-      <p>Used in 5 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>C / C++ <code>75%</code></h3>
-      <p><strong>INTERMEDIATE</strong></p>
-      <p><code>████████░░</code></p>
-      <p>Memory management, data structures and algorithms, and operating system concepts.</p>
-      <p><code>#Pointers</code> <code>#Algorithms</code> <code>#Memory</code> <code>#SystemCalls</code></p>
-      <p>Used in 3 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>SQL &amp; PostgreSQL <code>88%</code></h3>
-      <p><strong>ADVANCED</strong></p>
-      <p><code>█████████░</code></p>
-      <p>Query optimization, indexing, relational schema design, transactions, and migrations.</p>
-      <p><code>#PostgreSQL</code> <code>#MySQL</code> <code>#Indexing</code> <code>#ORMs</code></p>
-      <p>Used in 9 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Rust <code>62%</code></h3>
-      <p><strong>LEARNING</strong></p>
-      <p><code>██████░░░░</code></p>
-      <p>Exploring memory safety without garbage collection, WebAssembly, and fast systems tooling.</p>
-      <p><code>#Cargo</code> <code>#Ownership</code> <code>#Wasm</code></p>
-      <p>Used in 2 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Google Cloud Platform <code>88%</code></h3>
-      <p><strong>ADVANCED</strong></p>
-      <p><code>█████████░</code></p>
-      <p>Cloud Run, Cloud Storage, Compute Engine, Artifact Registry, and IAM.</p>
-      <p><code>#CloudRun</code> <code>#GCS</code> <code>#ComputeEngine</code> <code>#IAM</code></p>
-      <p>Used in 6 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Amazon Web Services <code>82%</code></h3>
-      <p><strong>ADVANCED</strong></p>
-      <p><code>████████░░</code></p>
-      <p>EC2, S3, Lambda, CloudWatch, and cloud resource administration.</p>
-      <p><code>#EC2</code> <code>#S3</code> <code>#Lambda</code> <code>#Route53</code></p>
-      <p>Used in 5 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Docker &amp; Containerization <code>90%</code></h3>
-      <p><strong>EXPERT</strong></p>
-      <p><code>█████████░</code></p>
-      <p>Multi-stage Dockerfiles, Compose stacks, image optimization, and security scanning.</p>
-      <p><code>#MultiStage</code> <code>#Compose</code> <code>#Alpine</code> <code>#Security</code></p>
-      <p>Used in 9 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Kubernetes <code>76%</code></h3>
-      <p><strong>INTERMEDIATE</strong></p>
-      <p><code>████████░░</code></p>
-      <p>Deployments, Services, Ingress, ConfigMaps, Secrets, and Minikube.</p>
-      <p><code>#Deployments</code> <code>#Services</code> <code>#Ingress</code> <code>#Minikube</code></p>
-      <p>Used in 3 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Terraform (IaC) <code>78%</code></h3>
-      <p><strong>INTERMEDIATE</strong></p>
-      <p><code>████████░░</code></p>
-      <p>Repeatable infrastructure provisioning across Google Cloud and AWS.</p>
-      <p><code>#HCL</code> <code>#State</code> <code>#AWSProvider</code> <code>#GCPProvider</code></p>
-      <p>Used in 3 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>CI/CD &amp; GitHub Actions <code>85%</code></h3>
-      <p><strong>ADVANCED</strong></p>
-      <p><code>█████████░</code></p>
-      <p>Automated tests, linting, container builds, and deployments to Cloud Run and EC2.</p>
-      <p><code>#GitHubActions</code> <code>#Pipelines</code> <code>#Testing</code> <code>#Deploy</code></p>
-      <p>Used in 7 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Git &amp; GitHub <code>95%</code></h3>
-      <p><strong>EXPERT</strong></p>
-      <p><code>██████████</code></p>
-      <p>Branching strategies, interactive rebase, pull requests, code reviews, and releases.</p>
-      <p><code>#GitFlow</code> <code>#Rebase</code> <code>#CodeReview</code> <code>#PRAutomation</code></p>
-      <p>Used in 12 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Redis <code>80%</code></h3>
-      <p><strong>PROFICIENT</strong></p>
-      <p><code>████████░░</code></p>
-      <p>In-memory caching, Pub/Sub, rate limiting, and session caching for backend services.</p>
-      <p><code>#Caching</code> <code>#PubSub</code> <code>#Sessions</code> <code>#KeyValue</code></p>
-      <p>Used in 4 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Linux Administration <code>88%</code></h3>
-      <p><strong>ADVANCED</strong></p>
-      <p><code>█████████░</code></p>
-      <p>Ubuntu/Debian servers, Bash, systemd, SSH, firewall configuration, and cron.</p>
-      <p><code>#Bash</code> <code>#SSH</code> <code>#Systemd</code> <code>#Cron</code></p>
-      <p>Used in 8 projects · <a href="https://dennis-opiyo-portfolio.vercel.app/">Inspect ↗</a></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./skills-tree.svg" alt="Technology skill cards branching from a central cyan line" width="100%" />
+</p>
 
 ## Education & community
 

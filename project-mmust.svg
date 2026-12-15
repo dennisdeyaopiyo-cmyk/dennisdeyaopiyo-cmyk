@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">MMUST Campus Cloud Sync &amp; Document Portal</title>
+  <desc id="description">A cloud-native learning resource hub built with Go, Google Cloud, PostgreSQL, React, and Docker.</desc>
+  <rect width="1200" height="300" rx="34" fill="#0d2138" stroke="#19d8ff" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="280" rx="26" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <rect x="38" y="38" width="8" height="224" rx="4" fill="#19d8ff"/>
+  <text x="74" y="76" fill="#19d8ff" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">MMUST Campus Cloud Sync &amp; Document Portal</text>
+  <text x="74" y="119" fill="#eef8ff" font-family="Arial, Helvetica, sans-serif" font-size="19">
+    <tspan x="74">A cloud-native learning resource hub with a Go API on Google Cloud Run, signed</tspan>
+    <tspan x="74" dy="27">Cloud Storage downloads, PostgreSQL, and a React frontend.</tspan>
+  </text>
+  <g fill="#0d2a3c" stroke="#2f5d75">
+    <rect x="74" y="190" width="53" height="30" rx="15"/><rect x="135" y="190" width="130" height="30" rx="15"/>
+    <rect x="273" y="190" width="132" height="30" rx="15"/><rect x="413" y="190" width="112" height="30" rx="15"/>
+    <rect x="533" y="190" width="76" height="30" rx="15"/><rect x="617" y="190" width="83" height="30" rx="15"/>
+  </g>
+  <g fill="#8fdcf0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
+    <text x="100" y="210" text-anchor="middle">Go</text><text x="200" y="210" text-anchor="middle">GCP Cloud Run</text>
+    <text x="339" y="210" text-anchor="middle">Cloud Storage</text><text x="469" y="210" text-anchor="middle">PostgreSQL</text>
+    <text x="571" y="210" text-anchor="middle">React</text><text x="658" y="210" text-anchor="middle">Docker</text>
+  </g>
+</svg>
