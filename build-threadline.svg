@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title description">
+  <title id="title">Threadline Clothing Store</title>
+  <desc id="description">A live clothing-shopping experience.</desc>
+  <rect width="1200" height="170" rx="30" fill="#132a3c" stroke="#57f2ce" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="150" rx="22" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <rect x="34" y="34" width="8" height="102" rx="4" fill="#57f2ce"/>
+  <text x="68" y="70" fill="#57f2ce" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">Threadline Clothing Store</text>
+  <text x="68" y="109" fill="#eef8ff" font-family="Arial, Helvetica, sans-serif" font-size="18">Live clothing-shopping experience.</text>
+</svg>

@@ -1,27 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1840" viewBox="0 0 1200 1840" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3440" viewBox="0 0 1200 3440" role="img" aria-labelledby="title description">
   <title id="title">Dennis Opiyo technology skills</title>
   <desc id="description">A clean technology skill tree with rectangular cards branching from a central cyan line.</desc>
 
-  <rect width="1200" height="1840" fill="#07111f"/>
-  <path d="M600 42V1798" fill="none" stroke="#19d8ff" stroke-width="4"/>
+  <path d="M600 42V3398" fill="none" stroke="#19d8ff" stroke-width="4"/>
 
   <g fill="none" stroke="#19d8ff" stroke-width="3">
     <path d="M600 135H535"/>
-    <path d="M600 135H665"/>
-    <path d="M600 345H535"/>
     <path d="M600 345H665"/>
     <path d="M600 555H535"/>
-    <path d="M600 555H665"/>
-    <path d="M600 765H535"/>
     <path d="M600 765H665"/>
     <path d="M600 975H535"/>
-    <path d="M600 975H665"/>
-    <path d="M600 1185H535"/>
     <path d="M600 1185H665"/>
     <path d="M600 1395H535"/>
-    <path d="M600 1395H665"/>
-    <path d="M600 1605H535"/>
     <path d="M600 1605H665"/>
+    <path d="M600 1815H535"/>
+    <path d="M600 2025H665"/>
+    <path d="M600 2235H535"/>
+    <path d="M600 2445H665"/>
+    <path d="M600 2655H535"/>
+    <path d="M600 2865H665"/>
+    <path d="M600 3075H535"/>
+    <path d="M600 3285H665"/>
   </g>
 
   <g fill="#19d8ff">
@@ -29,12 +28,16 @@
     <circle cx="600" cy="555" r="7"/><circle cx="600" cy="765" r="7"/>
     <circle cx="600" cy="975" r="7"/><circle cx="600" cy="1185" r="7"/>
     <circle cx="600" cy="1395" r="7"/><circle cx="600" cy="1605" r="7"/>
+    <circle cx="600" cy="1815" r="7"/><circle cx="600" cy="2025" r="7"/>
+    <circle cx="600" cy="2235" r="7"/><circle cx="600" cy="2445" r="7"/>
+    <circle cx="600" cy="2655" r="7"/><circle cx="600" cy="2865" r="7"/>
+    <circle cx="600" cy="3075" r="7"/><circle cx="600" cy="3285" r="7"/>
   </g>
 
   <g font-family="Arial, Helvetica, sans-serif" fill="#eef8ff">
     <g transform="translate(35 70)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="25" font-weight="700">Py</text>
       <text x="96" y="50" font-size="28" font-weight="700">Python</text>
@@ -53,9 +56,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 70)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 280)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">TS</text>
       <text x="96" y="50" font-size="28" font-weight="700">TypeScript / JavaScript</text>
@@ -74,9 +77,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 280)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 490)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">Go</text>
       <text x="96" y="50" font-size="28" font-weight="700">Go (Golang)</text>
@@ -95,9 +98,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 280)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 700)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="24" font-weight="700">Jv</text>
       <text x="96" y="50" font-size="28" font-weight="700">Java</text>
@@ -116,9 +119,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 490)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 910)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">C++</text>
       <text x="96" y="50" font-size="28" font-weight="700">C / C++</text>
@@ -137,9 +140,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 490)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 1120)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">SQL</text>
       <text x="96" y="50" font-size="28" font-weight="700">SQL &amp; PostgreSQL</text>
@@ -158,9 +161,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 700)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 1330)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">Rs</text>
       <text x="96" y="50" font-size="28" font-weight="700">Rust</text>
@@ -179,9 +182,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 700)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 1540)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">GCP</text>
       <text x="96" y="50" font-size="28" font-weight="700">Google Cloud Platform</text>
@@ -200,9 +203,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 910)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 1750)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">AWS</text>
       <text x="96" y="50" font-size="28" font-weight="700">Amazon Web Services</text>
@@ -221,9 +224,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 910)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 1960)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">DK</text>
       <text x="96" y="50" font-size="28" font-weight="700">Docker &amp; Containers</text>
@@ -242,9 +245,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 1120)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 2170)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">K8s</text>
       <text x="96" y="50" font-size="28" font-weight="700">Kubernetes</text>
@@ -263,9 +266,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 1120)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 2380)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">TF</text>
       <text x="96" y="50" font-size="28" font-weight="700">Terraform (IaC)</text>
@@ -284,9 +287,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 1330)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 2590)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">CI</text>
       <text x="96" y="50" font-size="28" font-weight="700">CI/CD &amp; GitHub Actions</text>
@@ -305,9 +308,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 1330)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 2800)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">Git</text>
       <text x="96" y="50" font-size="28" font-weight="700">Git &amp; GitHub</text>
@@ -326,9 +329,9 @@
       </g>
     </g>
 
-    <g transform="translate(35 1540)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(35 3010)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">RS</text>
       <text x="96" y="50" font-size="28" font-weight="700">Redis</text>
@@ -347,9 +350,9 @@
       </g>
     </g>
 
-    <g transform="translate(665 1540)">
-      <rect width="500" height="185" rx="46" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
-      <rect x="3" y="3" width="494" height="179" rx="43" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
+    <g transform="translate(665 3220)">
+      <rect width="500" height="185" rx="18" fill="#10233a" stroke="#3a6688" stroke-width="2"/>
+      <rect x="3" y="3" width="494" height="179" rx="15" fill="none" stroke="#ffffff" stroke-opacity=".07"/>
       <rect x="24" y="24" width="54" height="54" rx="12" fill="#123c56" stroke="#19d8ff"/>
       <text x="51" y="58" text-anchor="middle" fill="#19d8ff" font-size="23" font-weight="700">LX</text>
       <text x="96" y="50" font-size="28" font-weight="700">Linux Administration</text>

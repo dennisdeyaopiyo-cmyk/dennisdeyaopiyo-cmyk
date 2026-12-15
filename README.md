@@ -51,15 +51,26 @@
 
 ### More builds
 
-- **Food Safety & Facility Guardian** — Current IoT project to monitor storage conditions and explore pest deterrence and access alerts.
-- **Smart Door Visitor Monitor** — Connected-door concept for notifying owners about recognized and unknown visitors.
-- **Threadline Clothing Store** — [Live clothing-shopping experience](https://threadline-orcin-phi.vercel.app/).
-- **Payment Integration Demo** — [Paystack checkout experiment](https://paystack-intergrations.vercel.app/). Payment authorization belongs in the provider’s approved flow; never collect a customer’s M-Pesa PIN.
+<p align="center">
+  <img src="./build-food-safety.svg" alt="Food Safety &amp; Facility Guardian" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./build-smart-door.svg" alt="Smart Door Visitor Monitor" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://threadline-orcin-phi.vercel.app/"><img src="./build-threadline.svg" alt="Threadline Clothing Store live clothing-shopping experience" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://paystack-intergrations.vercel.app/"><img src="./build-payment.svg" alt="Payment Integration Demo Paystack checkout experiment" width="100%" /></a>
+</p>
 
 ## Technology toolkit
 
 <p align="center">
-  <img src="./skills-tree.svg" alt="Technology skill cards branching from a central cyan line" width="100%" />
+  <img src="./skills-tree-transparent.svg" alt="Technology skill cards branching from a central cyan line" width="100%" />
 </p>
 
 ## Education & community
