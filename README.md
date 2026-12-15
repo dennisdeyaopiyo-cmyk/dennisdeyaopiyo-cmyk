@@ -1,13 +1,12 @@
 <div align="center">
   <img src="./profile-banner.svg" alt="Building reliable software across full-stack, cloud, and IoT" width="100%" />
   <br /><br />
-  <img src="./profile-photo.png" alt="Portrait of Dennis Opiyo in a cyan and blue circular frame" width="156" />
-  <h1>Dennis Opiyo</h1>
+  <img src="./developer-profile-card-v5.png" alt="Dennis Opiyo developer profile card" width="320" />
   <p><strong>Software &amp; Cloud Engineer</strong><br />Full-Stack Development · Cloud Infrastructure · IoT</p>
   <p>
-    <img src="./availability-button.svg" alt="Available for software and cloud roles" width="410" />
     <img src="./mmust-button.svg" alt="MMUST" width="130" />
   </p>
+  <p align="center"><img src="./status-pill.svg" alt="Available for Software and Cloud Roles" width="620" /></p>
   <p>
     <a href="https://dennis-opiyo-portfolio.vercel.app/"><img src="./portfolio-button.svg" alt="Portfolio" width="150" /></a>
     <a href="mailto:dennisdeyaopiyo@gmail.com"><img src="./email-button.svg" alt="Email" width="130" /></a>
