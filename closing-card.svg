@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Let us build something thoughtful</title>
+  <desc id="description">A closing call to action for useful problems, thoughtful ideas, and meaningful software.</desc>
+
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#19d8ff" stop-opacity=".24"/>
+      <stop offset=".55" stop-color="#102b54" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#071525" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071525"/>
+      <stop offset=".5" stop-color="#0d2138"/>
+      <stop offset="1" stop-color="#102b54"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#19d8ff"/>
+      <stop offset=".5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#8acbff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="34" fill="url(#background)" stroke="#19d8ff" stroke-width="2"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <rect x="10" y="10" width="1180" height="340" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+
+  <g fill="#19d8ff">
+    <circle cx="104" cy="84" r="4"/>
+    <circle cx="112" cy="138" r="2"/>
+    <circle cx="1090" cy="78" r="3"/>
+    <circle cx="1104" cy="155" r="5"/>
+    <circle cx="1092" cy="278" r="2"/>
+    <circle cx="154" cy="286" r="3"/>
+  </g>
+
+  <path d="M346 58h508" stroke="url(#accent)" stroke-width="2" opacity=".7"/>
+  <path d="M600 38l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#ffffff"/>
+
+  <text x="600" y="132" fill="#8acbff" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="4" text-anchor="middle">HAVE A USEFUL PROBLEM TO SOLVE?</text>
+  <text x="600" y="190" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" text-anchor="middle">Let’s build something thoughtful.</text>
+  <text x="600" y="230" fill="#b8d8ef" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="middle">From first spark to reliable system — let’s make it real.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle">
+    <rect x="386" y="264" width="208" height="54" rx="27" fill="#19d8ff"/>
+    <text x="490" y="298" fill="#071525">START A CONVERSATION</text>
+    <rect x="616" y="264" width="198" height="54" rx="27" fill="none" stroke="#8acbff" stroke-width="2"/>
+    <text x="715" y="298" fill="#eef8ff">EXPLORE MY WORK</text>
+  </g>
+</svg>

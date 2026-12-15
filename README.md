@@ -74,24 +74,40 @@
 
 ## Education & community
 
-- **BSc Computer Science** — MMUST, 2023–2027
-- **Student Tech Lead & Cloud Peer Mentor** — MMUST Developer Student Community
-- **1st place** — MMUST Annual Innovation Hackathon, 2025
-- **14+ projects built** across full-stack, cloud, and IoT work
+<p align="center">
+  <img src="./education-community-card.svg" alt="Education and community highlights: BSc Computer Science at MMUST, Student Tech Lead and Cloud Peer Mentor, first place at the MMUST Annual Innovation Hackathon, and 14+ projects built" width="100%" />
+</p>
 
 ## Ideas for future builds
 
-- **AI:** A private, source-linked assistant for searching team or personal documents.
-- **Data:** An open-data pipeline with validation and an interactive insights dashboard.
-- **Mobile:** An offline-first field inspection app with reliable background sync.
-- **Cloud:** A reusable deployment starter with infrastructure as code, monitoring, and cost visibility.
-- **Accessibility:** A browser helper that explains practical fixes for common accessibility issues.
+<p align="center">
+  <img src="./future-ai-card.svg" alt="AI: A private, source-linked assistant for searching team or personal documents" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./future-data-card.svg" alt="Data: An open-data pipeline with validation and an interactive insights dashboard" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./future-mobile-card.svg" alt="Mobile: An offline-first field inspection app with reliable background sync" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./future-cloud-card.svg" alt="Cloud: A reusable deployment starter with infrastructure as code, monitoring, and cost visibility" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./future-accessibility-card.svg" alt="Accessibility: A browser helper that explains practical fixes for common accessibility issues" width="100%" />
+</p>
 
 ---
 
-<div align="center">
-  <p><strong>Have a useful problem to solve?</strong></p>
-  <a href="mailto:dennisdeyaopiyo@gmail.com">Let’s build something thoughtful ↗</a>
-  <br /><br />
-  <sub>More about my work: <a href="https://dennis-opiyo-portfolio.vercel.app/">dennis-opiyo-portfolio.vercel.app</a></sub>
-</div>
+<p align="center">
+  <a href="mailto:dennisdeyaopiyo@gmail.com">
+    <img src="./closing-card.svg" alt="Have a useful problem to solve? Let's build something thoughtful. Start a conversation or explore my work." width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dennis-opiyo-portfolio.vercel.app/">Explore my work ↗</a>
+</p>

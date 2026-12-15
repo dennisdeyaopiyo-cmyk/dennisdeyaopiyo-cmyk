@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title description">
+  <title id="title">Education and community highlights</title>
+  <desc id="description">BSc Computer Science, Student Tech Lead and Cloud Peer Mentor, first place at the MMUST Annual Innovation Hackathon, and more than fourteen projects built.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2138"/>
+      <stop offset="1" stop-color="#102b54"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#19d8ff"/>
+      <stop offset="1" stop-color="#8acbff"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" rx="34" fill="url(#background)" stroke="#19d8ff" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="500" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="40" y="38" width="1120" height="6" rx="3" fill="url(#accent)"/>
+
+  <g fill="#0d2138" stroke="#19d8ff" stroke-width="2">
+    <rect x="40" y="72" width="540" height="176" rx="24"/>
+    <rect x="620" y="72" width="540" height="176" rx="24"/>
+    <rect x="40" y="272" width="540" height="176" rx="24"/>
+    <rect x="620" y="272" width="540" height="176" rx="24"/>
+  </g>
+
+  <g fill="none" stroke="#19d8ff" stroke-width="3">
+    <path d="M78 118h42l-21 14z"/>
+    <path d="M76 132h46v18c-12 10-34 10-46 0z"/>
+    <path d="M120 118v26"/>
+    <path d="M666 112l18 18 18-18m-36 18h36m-36 16h36"/>
+    <path d="M658 112h52v48h-52z"/>
+    <path d="M90 326l20-12 20 12-20 12z"/>
+    <path d="M78 326v28l32 18 32-18v-28"/>
+    <path d="M90 332v16l20 12 20-12v-16"/>
+    <path d="M668 330h42v42h-42z"/>
+    <path d="M680 318h18v66m-30-54h42m-42 42h42"/>
+  </g>
+
+  <g fill="#19d8ff" font-family="Arial, Helvetica, sans-serif">
+    <text x="142" y="126" font-size="25" font-weight="700">BSc Computer Science</text>
+    <text x="142" y="160" fill="#eef8ff" font-size="21" font-weight="700">MMUST</text>
+    <text x="142" y="191" fill="#b8d8ef" font-size="18">2023–2027</text>
+
+    <text x="742" y="126" font-size="25" font-weight="700">Student Tech Lead</text>
+    <text x="742" y="160" fill="#eef8ff" font-size="21" font-weight="700">Cloud Peer Mentor</text>
+    <text x="742" y="191" fill="#b8d8ef" font-size="18">MMUST Developer Student Community</text>
+
+    <text x="142" y="326" font-size="25" font-weight="700">1st Place</text>
+    <text x="142" y="360" fill="#eef8ff" font-size="21" font-weight="700">MMUST Annual Innovation Hackathon</text>
+    <text x="142" y="391" fill="#b8d8ef" font-size="18">2025</text>
+
+    <text x="742" y="326" font-size="25" font-weight="700">14+ Projects Built</text>
+    <text x="742" y="360" fill="#eef8ff" font-size="21" font-weight="700">Full-stack, cloud, and IoT</text>
+    <text x="742" y="391" fill="#b8d8ef" font-size="18">Practical systems from idea to deployment</text>
+  </g>
+</svg>

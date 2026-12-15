@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title description">
+  <title id="title">Cloud future build</title>
+  <desc id="description">A reusable deployment starter with infrastructure as code, monitoring, and cost visibility.</desc>
+  <rect width="1200" height="220" rx="34" fill="#102b54" stroke="#8acbff" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="200" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="38" y="38" width="8" height="144" rx="4" fill="#8acbff"/>
+  <text x="74" y="74" fill="#8acbff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">Cloud · Reusable deployment starter</text>
+  <text x="74" y="116" fill="#eef8ff" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    <tspan x="74">Infrastructure as code, monitoring, and cost visibility in one reusable starter.</tspan>
+  </text>
+</svg>

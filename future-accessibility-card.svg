@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title description">
+  <title id="title">Accessibility future build</title>
+  <desc id="description">A browser helper that explains practical fixes for common accessibility issues.</desc>
+  <rect width="1200" height="220" rx="34" fill="#0d2138" stroke="#19d8ff" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="200" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="38" y="38" width="8" height="144" rx="4" fill="#19d8ff"/>
+  <text x="74" y="74" fill="#19d8ff" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">Accessibility · Browser helper</text>
+  <text x="74" y="116" fill="#eef8ff" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    <tspan x="74">Practical explanations and fixes for common accessibility issues.</tspan>
+  </text>
+</svg>
